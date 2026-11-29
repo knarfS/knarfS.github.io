@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
 <meta name="generator" content="pdoc3 0.7.3.dev245+g86b3e0e75">
 <title>smuview API documentation</title>
-<meta name="description" content="The SmuView 0.0.6-git-8f69337 Python bindings …">
+<meta name="description" content="The SmuView 0.0.6-git-1a98415 Python bindings …">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/10up-sanitize.css/13.0.0/sanitize.min.css" integrity="sha512-y1dtMcuvtTMJc1yPgEqF0ZjQbhnc/bFhyvIyVNb9Zk5mIGtqVaAB1Ttl28su8AvFMOY0EwRbAe+HCLqj6W7/KA==" crossorigin>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/10up-sanitize.css/13.0.0/typography.min.css" integrity="sha512-Y1DYSb995BAfxobCkKepB1BqJJTPrOp3zPL74AWFugHHmmdcvO+C48WLrUOlhGMc0QG7AE3f7gmvvcrmX2fDoA==" crossorigin>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css" crossorigin>
@@ -36,7 +36,7 @@ el.replaceWith(d);
 <h1 class="title">Module <code>smuview</code></h1>
 </header>
 <section id="section-intro">
-<p>The SmuView 0.0.6-git-8f69337 Python bindings.</p>
+<p>The SmuView 0.0.6-git-1a98415 Python bindings.</p>
 <p>The Python bindings are a scripting extension for SmuView to automate, setup and control complex or repetitive measurements, to process the incoming data and to create a standardized user interface for those measurements.</p>
 <p>The smuview module offers two default object instances: <code><a title="smuview.Session" href="#smuview.Session">Session</a></code> and <code><a title="smuview.UiProxy" href="#smuview.UiProxy">UiProxy</a></code>.
 The <code><a title="smuview.Session" href="#smuview.Session">Session</a></code> object gives access to already connected devices or connects new devices. The returned device object can then be used to read data from the device or control the device.
@@ -81,7 +81,7 @@ UiProxy.add_device_tab(dmm_dev)
 <h3>Methods</h3>
 <dl>
 <dt id="smuview.AnalogSampleSignal.get_sample"><code class="name flex">
-<span>def <span class="ident">get_sample</span></span>(<span>self: <a title="smuview.AnalogSampleSignal" href="#smuview.AnalogSampleSignal">AnalogSampleSignal</a>,<br>pos: typing.SupportsInt | typing.SupportsIndex) ‑> tuple[int, float] | None</span>
+<span>def <span class="ident">get_sample</span></span>(<span>self: <a title="smuview.AnalogSampleSignal" href="#smuview.AnalogSampleSignal">AnalogSampleSignal</a>,<br>pos: <class 'SupportsInt'> | <class 'SupportsIndex'>) ‑> tuple[int, float] | None</span>
 </code></dt>
 <dd>
 <div class="desc"><p>Return the sample for the given position.</p>
@@ -97,7 +97,7 @@ UiProxy.add_device_tab(dmm_dev)
 </dl></div>
 </dd>
 <dt id="smuview.AnalogSampleSignal.push_sample"><code class="name flex">
-<span>def <span class="ident">push_sample</span></span>(<span>self: <a title="smuview.AnalogSampleSignal" href="#smuview.AnalogSampleSignal">AnalogSampleSignal</a>,<br>sample: typing.SupportsFloat | typing.SupportsIndex,<br>pos: typing.SupportsInt | typing.SupportsIndex,<br>digits: typing.SupportsInt | typing.SupportsIndex,<br>decimal_places: typing.SupportsInt | typing.SupportsIndex)</span>
+<span>def <span class="ident">push_sample</span></span>(<span>self: <a title="smuview.AnalogSampleSignal" href="#smuview.AnalogSampleSignal">AnalogSampleSignal</a>,<br>sample: <class 'SupportsFloat'> | <class 'SupportsIndex'>,<br>pos: <class 'SupportsInt'> | <class 'SupportsIndex'>,<br>digits: <class 'SupportsInt'> | <class 'SupportsIndex'>,<br>decimal_places: <class 'SupportsInt'> | <class 'SupportsIndex'>)</span>
 </code></dt>
 <dd>
 <div class="desc"><p>Push a new sample to the signal.</p>
@@ -155,7 +155,7 @@ UiProxy.add_device_tab(dmm_dev)
 </dl></div>
 </dd>
 <dt id="smuview.AnalogTimeSignal.get_sample"><code class="name flex">
-<span>def <span class="ident">get_sample</span></span>(<span>self: <a title="smuview.AnalogTimeSignal" href="#smuview.AnalogTimeSignal">AnalogTimeSignal</a>,<br>pos: typing.SupportsInt | typing.SupportsIndex,<br>relative_time: bool) ‑> tuple[float, float] | None</span>
+<span>def <span class="ident">get_sample</span></span>(<span>self: <a title="smuview.AnalogTimeSignal" href="#smuview.AnalogTimeSignal">AnalogTimeSignal</a>,<br>pos: <class 'SupportsInt'> | <class 'SupportsIndex'>,<br>relative_time: bool) ‑> tuple[float, float] | None</span>
 </code></dt>
 <dd>
 <div class="desc"><p>Return the sample at the given position.</p>
@@ -173,7 +173,7 @@ UiProxy.add_device_tab(dmm_dev)
 </dl></div>
 </dd>
 <dt id="smuview.AnalogTimeSignal.push_sample"><code class="name flex">
-<span>def <span class="ident">push_sample</span></span>(<span>self: <a title="smuview.AnalogTimeSignal" href="#smuview.AnalogTimeSignal">AnalogTimeSignal</a>,<br>sample: typing.SupportsFloat | typing.SupportsIndex,<br>timestamp: typing.SupportsFloat | typing.SupportsIndex,<br>digits: typing.SupportsInt | typing.SupportsIndex,<br>decimal_places: typing.SupportsInt | typing.SupportsIndex)</span>
+<span>def <span class="ident">push_sample</span></span>(<span>self: <a title="smuview.AnalogTimeSignal" href="#smuview.AnalogTimeSignal">AnalogTimeSignal</a>,<br>sample: <class 'SupportsFloat'> | <class 'SupportsIndex'>,<br>timestamp: <class 'SupportsFloat'> | <class 'SupportsIndex'>,<br>digits: <class 'SupportsInt'> | <class 'SupportsIndex'>,<br>decimal_places: <class 'SupportsInt'> | <class 'SupportsIndex'>)</span>
 </code></dt>
 <dd>
 <div class="desc"><p>Push a new sample to the signal.</p>
@@ -1196,7 +1196,7 @@ over current protection (OCP) feature.</p></div>
 <div class="desc"><p>Always returns <code>False</code>.</p></div>
 </dd>
 <dt id="smuview.PyStreamBuf.read"><code class="name flex">
-<span>def <span class="ident">read</span></span>(<span>self: <a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a>,<br>size: typing.SupportsInt | typing.SupportsIndex) ‑> str</span>
+<span>def <span class="ident">read</span></span>(<span>self: <a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a>,<br>size: <class 'SupportsInt'> | <class 'SupportsIndex'>) ‑> str</span>
 </code></dt>
 <dd>
 <div class="desc"><p>Raises an <code>OSError</code>, because <code><a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a></code> is write only.</p></div>
@@ -1208,19 +1208,19 @@ over current protection (OCP) feature.</p></div>
 <div class="desc"><p>Always returns <code>False</code>.</p></div>
 </dd>
 <dt id="smuview.PyStreamBuf.readline"><code class="name flex">
-<span>def <span class="ident">readline</span></span>(<span>self: <a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a>,<br>size: typing.SupportsInt | typing.SupportsIndex) ‑> str</span>
+<span>def <span class="ident">readline</span></span>(<span>self: <a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a>,<br>size: <class 'SupportsInt'> | <class 'SupportsIndex'>) ‑> str</span>
 </code></dt>
 <dd>
 <div class="desc"><p>Raises an <code>OSError</code>, because <code><a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a></code> is write only.</p></div>
 </dd>
 <dt id="smuview.PyStreamBuf.readlines"><code class="name flex">
-<span>def <span class="ident">readlines</span></span>(<span>self: <a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a>,<br>hint: typing.SupportsInt | typing.SupportsIndex) ‑> list[str]</span>
+<span>def <span class="ident">readlines</span></span>(<span>self: <a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a>,<br>hint: <class 'SupportsInt'> | <class 'SupportsIndex'>) ‑> list[str]</span>
 </code></dt>
 <dd>
 <div class="desc"><p>Raises an <code>OSError</code>, because <code><a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a></code> is write only.</p></div>
 </dd>
 <dt id="smuview.PyStreamBuf.seek"><code class="name flex">
-<span>def <span class="ident">seek</span></span>(<span>self: <a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a>,<br>offset: typing.SupportsInt | typing.SupportsIndex,<br>whence: typing.SupportsInt | typing.SupportsIndex) ‑> int</span>
+<span>def <span class="ident">seek</span></span>(<span>self: <a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a>,<br>offset: <class 'SupportsInt'> | <class 'SupportsIndex'>,<br>whence: <class 'SupportsInt'> | <class 'SupportsIndex'>) ‑> int</span>
 </code></dt>
 <dd>
 <div class="desc"><p>Raises an <code>OSError</code>, because <code><a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a></code> is not seekable.</p></div>
@@ -1238,7 +1238,7 @@ over current protection (OCP) feature.</p></div>
 <div class="desc"><p>Raises an <code>OSError</code>, because <code><a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a></code> is not seekable.</p></div>
 </dd>
 <dt id="smuview.PyStreamBuf.truncate"><code class="name flex">
-<span>def <span class="ident">truncate</span></span>(<span>self: <a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a>,<br>size: typing.SupportsInt | typing.SupportsIndex) ‑> int</span>
+<span>def <span class="ident">truncate</span></span>(<span>self: <a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a>,<br>size: <class 'SupportsInt'> | <class 'SupportsIndex'>) ‑> int</span>
 </code></dt>
 <dd>
 <div class="desc"><p>Raises an <code>OSError</code>, because <code><a title="smuview.PyStreamBuf" href="#smuview.PyStreamBuf">PyStreamBuf</a></code> is not seekable.</p></div>
@@ -1864,7 +1864,7 @@ When you have set a channel to the plot, new curves will be automatically create
 </dl></div>
 </dd>
 <dt id="smuview.UiProxy.set_curve_color"><code class="name flex">
-<span>def <span class="ident">set_curve_color</span></span>(<span>self: <a title="smuview.UiProxy" href="#smuview.UiProxy">UiProxy</a>,<br>tab_id: str,<br>view_id: str,<br>curve_id: str,<br>color: tuple[typing.SupportsInt | typing.SupportsIndex, typing.SupportsInt | typing.SupportsIndex, typing.SupportsInt | typing.SupportsIndex])</span>
+<span>def <span class="ident">set_curve_color</span></span>(<span>self: <a title="smuview.UiProxy" href="#smuview.UiProxy">UiProxy</a>,<br>tab_id: str,<br>view_id: str,<br>curve_id: str,<br>color: tuple[<class 'SupportsInt'> | <class 'SupportsIndex'>, <class 'SupportsInt'> | <class 'SupportsIndex'>, <class 'SupportsInt'> | <class 'SupportsIndex'>])</span>
 </code></dt>
 <dd>
 <div class="desc"><p>Set the color of the given curve.</p>
@@ -1898,7 +1898,7 @@ When you have set a channel to the plot, new curves will be automatically create
 </dl></div>
 </dd>
 <dt id="smuview.UiProxy.show_double_input_dialog"><code class="name flex">
-<span>def <span class="ident">show_double_input_dialog</span></span>(<span>self: <a title="smuview.UiProxy" href="#smuview.UiProxy">UiProxy</a>,<br>title: str,<br>label: str,<br>value: typing.SupportsFloat | typing.SupportsIndex = 0.0,<br>decimals: typing.SupportsInt | typing.SupportsIndex = 1,<br>step: typing.SupportsFloat | typing.SupportsIndex = 0.1,<br>min: typing.SupportsFloat | typing.SupportsIndex = 2.2250738585072014e-308,<br>max: typing.SupportsFloat | typing.SupportsIndex = 1.7976931348623157e+308) ‑> object</span>
+<span>def <span class="ident">show_double_input_dialog</span></span>(<span>self: <a title="smuview.UiProxy" href="#smuview.UiProxy">UiProxy</a>,<br>title: str,<br>label: str,<br>value: <class 'SupportsFloat'> | <class 'SupportsIndex'> = 0.0,<br>decimals: <class 'SupportsInt'> | <class 'SupportsIndex'> = 1,<br>step: <class 'SupportsFloat'> | <class 'SupportsIndex'> = 0.1,<br>min: <class 'SupportsFloat'> | <class 'SupportsIndex'> = 2.2250738585072014e-308,<br>max: <class 'SupportsFloat'> | <class 'SupportsIndex'> = 1.7976931348623157e+308) ‑> object</span>
 </code></dt>
 <dd>
 <div class="desc"><p>Show a dialog window to get a float value from the user. It returns the entered float value or <code>None</code> if the Cancel button was pressed.</p>
@@ -1929,7 +1929,7 @@ Only has effect for Qt versions &gt;= 5.10!</dd>
 </dl></div>
 </dd>
 <dt id="smuview.UiProxy.show_int_input_dialog"><code class="name flex">
-<span>def <span class="ident">show_int_input_dialog</span></span>(<span>self: <a title="smuview.UiProxy" href="#smuview.UiProxy">UiProxy</a>,<br>title: str,<br>label: str,<br>value: typing.SupportsInt | typing.SupportsIndex = 0,<br>step: typing.SupportsInt | typing.SupportsIndex = 1,<br>min: typing.SupportsInt | typing.SupportsIndex = -2147483648,<br>max: typing.SupportsInt | typing.SupportsIndex = 2147483647) ‑> object</span>
+<span>def <span class="ident">show_int_input_dialog</span></span>(<span>self: <a title="smuview.UiProxy" href="#smuview.UiProxy">UiProxy</a>,<br>title: str,<br>label: str,<br>value: <class 'SupportsInt'> | <class 'SupportsIndex'> = 0,<br>step: <class 'SupportsInt'> | <class 'SupportsIndex'> = 1,<br>min: <class 'SupportsInt'> | <class 'SupportsIndex'> = -2147483648,<br>max: <class 'SupportsInt'> | <class 'SupportsIndex'> = 2147483647) ‑> object</span>
 </code></dt>
 <dd>
 <div class="desc"><p>Show a dialog window to get an integer value from the user. It returns the entered integer value or <code>None</code> if the Cancel button was pressed.</p>
@@ -2198,7 +2198,7 @@ Only has effect for Qt versions &gt;= 5.10!</dd>
 <h3>Methods</h3>
 <dl>
 <dt id="smuview.UserChannel.push_sample"><code class="name flex">
-<span>def <span class="ident">push_sample</span></span>(<span>self: <a title="smuview.UserChannel" href="#smuview.UserChannel">UserChannel</a>,<br>sample: typing.SupportsFloat | typing.SupportsIndex,<br>timestamp: typing.SupportsFloat | typing.SupportsIndex,<br>quantity: <a title="smuview.Quantity" href="#smuview.Quantity">Quantity</a>,<br>quantity_flags: Set[<a title="smuview.QuantityFlag" href="#smuview.QuantityFlag">QuantityFlag</a>],<br>unit: <a title="smuview.Unit" href="#smuview.Unit">Unit</a>,<br>digits: typing.SupportsInt | typing.SupportsIndex,<br>decimal_places: typing.SupportsInt | typing.SupportsIndex)</span>
+<span>def <span class="ident">push_sample</span></span>(<span>self: <a title="smuview.UserChannel" href="#smuview.UserChannel">UserChannel</a>,<br>sample: <class 'SupportsFloat'> | <class 'SupportsIndex'>,<br>timestamp: <class 'SupportsFloat'> | <class 'SupportsIndex'>,<br>quantity: <a title="smuview.Quantity" href="#smuview.Quantity">Quantity</a>,<br>quantity_flags: Set[<a title="smuview.QuantityFlag" href="#smuview.QuantityFlag">QuantityFlag</a>],<br>unit: <a title="smuview.Unit" href="#smuview.Unit">Unit</a>,<br>digits: <class 'SupportsInt'> | <class 'SupportsIndex'>,<br>decimal_places: <class 'SupportsInt'> | <class 'SupportsIndex'>)</span>
 </code></dt>
 <dd>
 <div class="desc"><p>Push a single sample to the channel.</p>
