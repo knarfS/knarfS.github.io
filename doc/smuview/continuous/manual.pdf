@@ -1,10 +1,10 @@
 %PDF-1.4
 %ÿÿÿÿ
 1 0 obj
-<< /Author (Version 0.0.6-git-1a98415, dated 2026-11-29)
-/CreationDate (D:20261129105615+00'00')
-/Creator (Version 0.0.6-git-1a98415, dated 2026-11-29)
-/ModDate (D:20261129105455+00'00')
+<< /Author (Version 0.0.6-git-1a98415, dated 2026-12-12)
+/CreationDate (D:20261212180646+00'00')
+/Creator (Version 0.0.6-git-1a98415, dated 2026-12-12)
+/ModDate (D:20261212180524+00'00')
 /Producer (Asciidoctor PDF 2.3.19, based on Prawn 2.5.0)
 /Title (SmuView User Manual)
 >>
@@ -72,7 +72,7 @@ ET
 BT
 282.77676 327.22493 Td
 /F1.0 13 Tf
-[<56> 60.05859 <657273696f6e20302e302e362d6769742d316139383431352c20646174656420323032362d31312d3239>] TJ
+[<56> 60.05859 <657273696f6e20302e302e362d6769742d316139383431352c20646174656420323032362d31322d3132>] TJ
 ET
 
 0.0 0.0 0.0 SCN
